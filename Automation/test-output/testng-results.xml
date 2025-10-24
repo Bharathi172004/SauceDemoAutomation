@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-24T12:35:03 IST" name="Suite" finished-at="2025-10-24T12:35:05 IST" duration-ms="2210">
+    <groups>
+    </groups>
+    <test started-at="2025-10-24T12:35:03 IST" name="Test" finished-at="2025-10-24T12:35:05 IST" duration-ms="2210">
+      <class name="TestCase.TestngMain">
+        <test-method is-config="true" signature="BrowserOpening()[pri:0, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:34:59 IST" name="BrowserOpening" finished-at="2025-10-24T12:35:03 IST" duration-ms="4433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- BrowserOpening -->
+        <test-method signature="logged()[pri:1, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:03 IST" name="logged" finished-at="2025-10-24T12:35:04 IST" duration-ms="388" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logged -->
+        <test-method signature="addedToCart()[pri:2, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:04 IST" name="addedToCart" finished-at="2025-10-24T12:35:04 IST" duration-ms="361" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addedToCart -->
+        <test-method signature="verification()[pri:3, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:04 IST" name="verification" finished-at="2025-10-24T12:35:04 IST" duration-ms="165" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verification -->
+        <test-method signature="toCheckOut()[pri:4, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:04 IST" name="toCheckOut" finished-at="2025-10-24T12:35:05 IST" duration-ms="422" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toCheckOut -->
+        <test-method signature="toOrder()[pri:5, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:05 IST" name="toOrder" finished-at="2025-10-24T12:35:05 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toOrder -->
+        <test-method signature="toLogout()[pri:7, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:05 IST" name="toLogout" finished-at="2025-10-24T12:35:05 IST" duration-ms="676" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- toLogout -->
+        <test-method is-config="true" signature="CloseBrowse()[pri:0, instance:TestCase.TestngMain@1fa121e2]" started-at="2025-10-24T12:35:05 IST" name="CloseBrowse" finished-at="2025-10-24T12:35:06 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CloseBrowse -->
+      </class> <!-- TestCase.TestngMain -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
